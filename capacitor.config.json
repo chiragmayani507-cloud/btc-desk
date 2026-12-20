@@ -1,0 +1,8 @@
+{
+  "appId": "com.chirag.btcpremiumdesk",
+  "appName": "BTC Premium Desk",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
